@@ -1,0 +1,155 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    perspective: 10000px;
+
+
+}
+
+body{
+    background-color: #f8f9fa;
+
+}
+
+
+/* start header home section */
+
+.header-home {
+    background-image: url(../images/bg-header-desktop.png);
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    width: 100%;
+    padding-top: 130px;
+
+}
+
+.header-home img {
+    margin-bottom: 60px;
+}
+
+.header-home h2 {
+    font-family: system-ui;
+    color: #000000be;
+    font-size: xxx-large;
+}
+
+.header-home p {
+    font-family: monospace;
+    width: 45%;
+    margin: auto;
+    margin-top: 40px;
+    font-size: 17px;
+    color: darkgray;
+}
+
+.header-home a {
+    color: white;
+    border-radius: 50px;
+    width: 227px;
+    height: 53px;
+    font-size: 21px;
+    margin: 9px;
+    margin-top: 43px;
+    font-family: monospace;
+    text-decoration: none;
+    transition: all 0.2s linear;
+}
+
+.header-home a {
+    background-color: hsl(172deg 66.96% 43.92%);
+    border: none;
+    box-shadow: 0 20px 20px rgba(0, 0, 0, 0.315);
+
+}
+
+.header-home a:nth-of-type(2) {
+    background-color: hsl(231.87deg 93.94% 67.65%);
+}
+
+
+
+
+
+.header-home a:hover {
+
+    transform: scale(1.1)
+}
+
+/* end header home section */
+
+
+
+/* start main home section */
+
+
+.track {
+    text-align: center;
+    font-family: monospace;
+    margin: auto;
+    margin-top: 200px;
+    width: 46%;
+    color: darkgrey;
+    line-height: 2;
+    word-spacing: -3px;
+}
+
+.track h2 {
+    color: #000000be;
+}
+
+
+.quick {
+    font-family: monospace;
+    margin-left: -27px;
+    margin-top: 70px;
+    color: darkgray;
+    width: 100%;
+}
+
+
+.right-side {
+    margin-left: 150px;
+}
+
+.right-side h3 {
+    color: #000000be;
+}
+
+
+/* end main home section */
+
+
+
+
+/* start access home section */
+
+
+.access {
+    text-align: center;
+    color: darkgray;
+    width: 586px;
+    margin: auto;
+    margin-top: 150px;
+}
+
+.access h2 {
+    color: #000000be;
+    margin-bottom: 20px;
+}
+
+
+/* end access home section */
+
+
+/* start img home section */
+
+
+.img-home {
+    text-align: center;
+    margin-top: 80px
+}
+
+
+/* end img home section */
